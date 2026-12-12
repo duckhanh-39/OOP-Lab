@@ -1,4 +1,4 @@
-package Lab02.Src.aims;
+package hust.soict.it1.aims.disc;
 
 public class DigitalVideoDisc {
     private String title;

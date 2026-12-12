@@ -1,4 +1,6 @@
-package Lab02.Src.aims;
+package hust.soict.it1.aims.cart;
+
+import hust.soict.it1.aims.disc.DigitalVideoDisc;
 
 public class Cart {
     public static final int MAX_NUMBERED_ORDERED = 20;
