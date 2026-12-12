@@ -18,6 +18,30 @@ public class Cart {
         }
     }
 
+    public void addDigitalVideoDisc(DigitalVideoDisc [] dvdList){
+        for (DigitalVideoDisc disc : dvdList){
+            if (qtyOrdered < MAX_NUMBERED_ORDERED){
+                itemsOrdered[qtyOrdered] = disc;
+                qtyOrdered++;
+                System.out.println("The disc " + disc.getTitle() + " has been added.");
+            }
+            else{
+                System.out.println("The cart is almost full. Cannot add: " + disc.getTitle());
+                break;
+            }
+        }
+    }
+
+    public void addDigitalVideoDisc(DigitalVideoDisc dvd1, DigitalVideoDisc dvd2){
+        if (qtyOrdered + 1 < MAX_NUMBERED_ORDERED){
+            addDigitalVideoDisc(dvd1);
+            addDigitalVideoDisc(dvd2);
+        }
+        else{
+            System.out.println("The cart is almost full. Cannot add DVDs!");
+        }
+    }
+
     public void removeDigitalVideoDisc(DigitalVideoDisc disc){
         for (int i = 0; i < qtyOrdered; i++){
             if (itemsOrdered[i] == disc){
@@ -39,5 +63,13 @@ public class Cart {
             total += itemsOrdered[i].getCost();
         }
         return total;
+    }
+
+    public void print(){
+        System.out.println("Ordered Items:");
+        for (int i = 0; i < qtyOrdered; i++){
+            System.out.println((i + 1) + ". DVD - " + itemsOrdered[i].getTitle() + " - " + itemsOrdered[i].getCategory() + " - " + itemsOrdered[i].getDirector() + " - " + itemsOrdered[i].getLength() + ": " + itemsOrdered[i].getCost() + "$");
+        }
+        System.out.println("Total cost: " + totalCost() + "$");
     }
 }
