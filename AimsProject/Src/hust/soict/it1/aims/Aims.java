@@ -1,4 +1,7 @@
-package Lab02.Src.aims;
+package hust.soict.it1.aims;
+
+import hust.soict.it1.aims.cart.Cart;
+import hust.soict.it1.aims.disc.DigitalVideoDisc;
 
 public class Aims {
     public static void main(String[] args){
