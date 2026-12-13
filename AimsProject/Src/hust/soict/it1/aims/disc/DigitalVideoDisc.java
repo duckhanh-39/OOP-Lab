@@ -41,6 +41,15 @@ public class DigitalVideoDisc {
         this.id = nbDigitalVideoDiscs;
     }
 
+    @Override
+    public String toString(){
+        return "DVD - " + this.title + " - " + this.category + " - " + this.director + " - " + this.length + ": " + this.cost + "$";
+    }
+
+    public boolean isMatch(String title){
+        return this.title.equalsIgnoreCase(title);
+    }
+
     public int getId() {
         return id;
     }
