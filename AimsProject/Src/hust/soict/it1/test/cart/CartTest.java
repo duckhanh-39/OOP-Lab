@@ -18,7 +18,9 @@ public class CartTest {
 
         cart.print();
 
-
+        cart.searchById(3);
+        cart.searchByTitle("The Lion King");
+        cart.searchByTitle("The Lion King 2");
     }
 
 }
