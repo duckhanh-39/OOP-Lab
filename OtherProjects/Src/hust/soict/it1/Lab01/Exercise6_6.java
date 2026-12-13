@@ -1,4 +1,4 @@
-package Lab01;
+package hust.soict.it1.Lab01;
 
 import java.util.Scanner;
 
